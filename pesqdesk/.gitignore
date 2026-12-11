@@ -1,0 +1,3 @@
+# O .gitignore da raiz do RustDesk ignora *png e *svg; a marca do PesqDesk precisa ir para o repositório.
+!*.png
+!*.svg
